@@ -1,5 +1,5 @@
 {% set name = "ory-client" %}
-{% set version = "1.22.103" %}
+{% set version = "1.22.104" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: a387f9231cefdb32c141a0f8def27fe914fca0a8571ab07711f2f1f994e8da27
+  sha256: 1df157bcc63bb396f79fb368cfa537cee689ce1b8500e71566d74007e3ea573b
 
 build:
   noarch: python
